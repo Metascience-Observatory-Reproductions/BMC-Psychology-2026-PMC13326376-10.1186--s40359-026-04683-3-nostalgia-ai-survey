@@ -169,7 +169,7 @@ The reproduced columns (participant descriptions and AI familiarity) are not plo
 - **The constants of the questionnaire items.** The 28 items of participants 2-291 fit a rounded lower-triangular linear map of their 28 draws (observation 5). I did not recover the covariance matrix, item means and item SDs behind that map as round numbers. A common correlation within a scale, with free item means and SDs, does not fit: for the NP items, no correlation between 0.40 and 0.69 orders all seven items without violations (`checks.py`, observation 5). The fitted constants are not unique, so these 8,120 cells are reported as following the stream, not as reproduced.
 - **Participant 1's questionnaire items** (sheet row 3, `NP1`-`ACC5`) do not follow the map that fits the other 290 participants. Its six participant-description cells are reproduced.
 - **268 draws** of the normal stream, between `AI_Familiarity` and the item block, are not used by any column of the file. One possibility is a variable that was generated but not included in the deposited file.
-- **Tables 4-8 do not match the deposited file**, while Table 3 does. The deposited output tables match the file. Which data the paper's Tables 4-8 were computed from is not explained.
+- **Tables 5-7 do not match the deposited file**, while Table 3 does. In Table 4, three of the four Cronbach's α values match (observation 6); Table 8 was not compared. The deposited output tables match the file. Which data the paper's Tables 5-7 were computed from is not explained.
 
 ## Open checks
 
